@@ -19,4 +19,4 @@ Python projects from ITSS 3311 (Introduction to Computer-Based Information Syste
 - **The Lost Lantern (Final Project):** Built a Python text adventure with 6 story scenes and 7 endings stored as dictionaries, using input validation, go-back and restart from a saved choice history, and assert tests that confirm every choice leads to a real scene or ending.
 
 ## Career Map
-_TODO: one sentence on which Career Map card surprised me most and why._
+The Legendary Weird Assignment surprised me the most because it allowed us to be creative and solve a challenge without having one specific correct answer.
