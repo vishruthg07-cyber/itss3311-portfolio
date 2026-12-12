@@ -15,7 +15,9 @@ Then type a name such as `Carlos`, `Emma`, or `Priya`.
 ![Grade book lookup running](screenshot.png)
 
 ## Discussion
-_TODO: 3-4 sentences in my own words answering this project's Career Map discussion prompt, tied to its real-world parallel._
+**Prompt:** *Why does it matter whether a function changes the original data or works on a copy?*
+
+It matters whether a function changes the original data or works on a copy because you don't want to accidentally lose or change important information. In our grade book assignment, we used `sorted()` to display grades in order without changing the original list. In a real system like Canvas or Salesforce, changing the original records just to display them in a different order could cause incorrect information to be saved. Working with a copy keeps the original data safe while still allowing users to view it differently.
 
 ## AI and outside code
 Claude (AI) helped set up this portfolio repo, write the README, and make the screenshot (the program was run with sample input and its terminal output saved as an image). The Python code is my own class work.
