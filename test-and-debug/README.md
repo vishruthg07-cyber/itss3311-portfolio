@@ -15,7 +15,9 @@ It runs from top to bottom and prints each fixed result.
 ![Test and debug running](screenshot.png)
 
 ## Discussion
-_TODO: 3-4 sentences in my own words answering this project's Career Map discussion prompt, tied to its real-world parallel._
+**Prompt:** *Why are logic errors harder to find than syntax errors?*
+
+Logic errors are harder to find than syntax errors because the program can run without showing any error messages, even when the results are wrong. Syntax errors usually stop the program immediately, making them easier to identify. In the Hero Builder assignment, one issue we had to account for was dividing by zero when there were zero rounds in a battle, so we fixed it by making the function return 0 instead. In real companies, on-call engineers and code reviewers have to carefully test programs and review the code to catch these types of mistakes before they affect users.
 
 ## AI and outside code
 The broken problems were provided by the instructor; the fixes and comments are mine. Claude (AI) helped set up this portfolio repo, write the README, and make the screenshot (the program was run with sample input and its terminal output saved as an image). The Python code is my own class work.
